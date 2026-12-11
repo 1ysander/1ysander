@@ -1,8 +1,8 @@
 # Lysander Elgar
 
-I study computer science and mathematics at Washington University in St. Louis. I use R and Python to study how cells are arranged in tissue and how immune receptors form networks.
+I study computer science and mathematics at Washington University in St. Louis. I’m interested in computational biology, especially immunology, as well as AI and machine learning.
 
-## Spatial transcriptomics · Chamessian Lab
+## Spatial transcriptomics · Borcherding Lab & Chamessian Lab
 
 **Which cells sit next to each other in the dorsal root ganglion, and how consistent are those patterns across mice?**
 
