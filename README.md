@@ -1,115 +1,30 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="header.svg">
-  <img src="header.svg" alt="Lysander Elgar. Research and software. Cells, networks, code." width="100%">
-</picture>
+# Lysander Elgar
 
-<p align="center">
-  <a href="#user-content-research">Research</a> &nbsp; / &nbsp;
-  <a href="#user-content-projects">Projects</a> &nbsp; / &nbsp;
-  <a href="#user-content-approach">How I work</a>
-</p>
+I study computer science and mathematics at Washington University in St. Louis. I use R and Python to study how cells are arranged in tissue and how immune receptors form networks.
 
-## About
+## Spatial transcriptomics · Chamessian Lab
 
-I'm **Lysander**, an undergraduate researcher at **Washington University in St. Louis**. I write code to study cells, immune networks, and the biology of pain. Outside the lab, I build applications and test ideas at hackathons.
+**Which cells sit next to each other in the dorsal root ganglion, and how consistent are those patterns across mice?**
 
-Most of my research code lives in private repositories. Below is a look at the questions I work on, my part in the analysis, and the projects you can explore here.
+I built an R and Seurat pipeline for **34,540 cells across 37 mouse dorsal root ganglia**. I compare cell labels from a reference atlas with clusters learned from the data. When the evidence is ambiguous, the pipeline can assign a broader cell type or leave the cell unlabeled.
 
-<br>
+For mice with tissue from both sides, I check whether the same cell pairs tend to be neighbors on the left and right.
 
-<a id="research"></a>
+## Computational immunology · Borcherding Lab
 
-## 01 / Research
+I'm working on two manuscript projects. The links below go to the lab's public software and examples.
 
-### Cells in context
+| Project | Research question | Code |
+| :--- | :--- | :--- |
+| [immNephila](https://github.com/BorchLab/immNephila) | Can networks of similar T-cell receptors help predict kidney transplant rejection beyond what HLA mismatch tells us? | [Build a network](https://github.com/BorchLab/immNephila#quick-start) |
+| [bHIVE](https://github.com/BorchLab/bHIVE) | How well does a classifier inspired by B-cell selection perform against other machine learning methods? | [Train a classifier](https://github.com/BorchLab/bHIVE#functional-api) |
 
-**CosMx-mDRG spatial transcriptomics · Chamessian Lab**
+The lab's [earlier transplant analysis](https://github.com/ncborcherding/immApex_manuscript/blob/main/R/main.R) turns receptor sequences into networks, measures their structure, and compares predictive models. [Read the preprint](https://pmc.ncbi.nlm.nih.gov/articles/PMC13174407/).
 
-I analyze mouse dorsal root ganglia, studying cell identity and spatial organization in sensory tissue. My work covers atlas-based annotation, unsupervised clustering, spatial statistics that account for tissue sections, and reproducible figures.
+## Selected code
 
-> **34,540 cells · 37 L4 dorsal root ganglia · 20 mice**
+**[Pain genetics](https://github.com/1ysander/gwas-snp-analysis)** · Python  
+I mapped 107 pain-associated variants against regulatory regions from 222 cell-type datasets. The [script](https://github.com/1ysander/gwas-snp-analysis/blob/main/main.py) ranks cell types by direct overlap, then repeats the search with a 500-base-pair buffer on the chromosome with the highest variant density.
 
-<details>
-<summary>Methods and scope</summary>
-
-I build workflows in R and Seurat, check cell-type annotations, validate clustering, and compare spatial patterns across tissue sections. Research code and source data are private.
-
-</details>
-
-### Immune networks before transplant
-
-**T-cell receptor topology · Borcherding Lab**
-
-I will join a manuscript revision studying whether pre-transplant TCR-beta sequence-similarity networks predict kidney allograft outcomes independently of HLA mismatch. I will rerun and stress-test the analysis, incorporate an external cohort, and help revise the figures and manuscript.
-
-[Read the earlier manuscript version ↗](https://pmc.ncbi.nlm.nih.gov/articles/PMC13174407/)
-
-<details>
-<summary>Methods and scope</summary>
-
-The project combines immune repertoire analysis, network science, and predictive modeling. My work also includes evaluating statistical and machine-learning extensions. Research code and patient-level data are private.
-
-</details>
-
-<br>
-
-<a id="projects"></a>
-
-## 02 / Projects
-
-### [Tracing pain-associated variants](https://github.com/1ysander/gwas-snp-analysis)
-
-An exploratory Python analysis comparing **107 pain-associated GWAS variants** with **222 cell-type regulatory-element sets**. It maps variants, calculates chromosomal density, and ranks cell types by overlap with candidate regulatory regions.
-
-**A question behind the code:** which cell types are worth a closer look?
-
-[Explore the analysis ↗](https://github.com/1ysander/gwas-snp-analysis)
-
-### [Argus](https://github.com/cifyr/argus)
-
-A team-built hackathon prototype that brings emergency messages, location, medical context, and dispatch contacts into a local macOS console. It combines Messages, Find My, Ollama, SQLite, and OpenStreetMap to support a human operator.
-
-**Design constraint:** the operator makes the call. Argus does not autonomously contact 911.
-
-[Explore the prototype ↗](https://github.com/cifyr/argus)
-
-### Sepsis Early Warning
-
-A four-person hackathon prototype pairing a clinical dashboard with FastAPI, a random forest model, and Gemini-generated explanations for nurses.
-
-**Demo scope:** the model was trained on synthetic patient trajectories. The hosted dashboard uses fixture data; model and agent components run locally.
-
-<details>
-<summary>Also on my workbench</summary>
-
-#### [Conversation Capture](https://github.com/1ysander/conversation-capture)
-
-An Apple Watch and iPhone app for recording, transcribing, summarizing, and asking questions about conversations. The architecture is defined; implementation is in progress. Built around SwiftUI, WatchConnectivity, and Supabase.
-
-#### [Projectly](https://github.com/1ysander/projectly)
-
-A shipping-workflow prototype built with TypeScript, React, Vite, and Supabase.
-
-</details>
-
-<br>
-
-<a id="approach"></a>
-
-## 03 / How I work
-
-I care about being able to trace a result back to its inputs, check the assumptions, and rerun the analysis. I try to make uncertainty visible and keep a project's claims close to what its code and data can support.
-
-**Research:** R, Seurat, ggplot2, Python, scikit-learn<br>
-**Applications:** TypeScript, React, FastAPI, SwiftUI, Supabase<br>
-**Across both:** Git, validation, reproducible workflows
-
-<br>
-
----
-
-<p align="center">
-  <sub>Lysander Elgar · Washington University in St. Louis</sub><br>
-  <a href="#">Back to top ↑</a>
-</p>
+**[Argus](https://github.com/cifyr/argus)** · macOS  
+My hackathon team built a console that puts incoming emergency texts, the sender's location, and local dispatch contacts on one screen. A human operator decides whether to call.
