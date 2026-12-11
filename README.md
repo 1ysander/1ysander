@@ -25,6 +25,3 @@ The lab's [earlier transplant analysis](https://github.com/ncborcherding/immApex
 
 **[Pain genetics](https://github.com/1ysander/gwas-snp-analysis)** · Python  
 I mapped 107 pain-associated variants against regulatory regions from 222 cell-type datasets. The [script](https://github.com/1ysander/gwas-snp-analysis/blob/main/main.py) ranks cell types by direct overlap, then repeats the search with a 500-base-pair buffer on the chromosome with the highest variant density.
-
-**[Argus](https://github.com/cifyr/argus)** · macOS  
-My hackathon team built a console that puts incoming emergency texts, the sender's location, and local dispatch contacts on one screen. A human operator decides whether to call.
