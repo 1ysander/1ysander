@@ -1,6 +1,6 @@
 # Lysander Elgar
 
-I study computer science and mathematics at Washington University in St. Louis. I’m interested in computational biology, especially immunology, as well as AI and machine learning.
+I study computer science and mathematics at Washington University in St. Louis. I’m interested in CompBio, especially immunology, as well as AI and ML.
 
 ## Spatial transcriptomics · Borcherding Lab & Chamessian Lab
 
