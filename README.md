@@ -1,8 +1,11 @@
 # Lysander Elgar
 
-I study computer science and mathematics at Washington University in St. Louis. I build tools to classify cells, map nerve tissue and study how the immune system responds to transplants.
+I study CS and math at WashU. Lately I’ve been working on cell maps, immune systems, and a bit of machine learning.
 
-## Selected projects
+[Personal site](https://lysander-elgar.lysander-rain.workers.dev/) · [bHIVE](https://github.com/BorchLab/bHIVE) · [Pain genetics](https://github.com/1ysander/gwas-snp-analysis)
+
+<details>
+<summary>More about my research</summary>
 
 ### [bHIVE](https://github.com/BorchLab/bHIVE) · Single-cell classification
 
@@ -22,9 +25,10 @@ For mice with samples from both sides, I check whether the same cell types tend 
 
 - **Programming and infrastructure** · R, Java, Python, Git, Google Cloud, Cloudflare hosting
 - **Modeling and analysis** · Seurat, igraph, randomForest, kernlab, XGBoost
-- **Wearable integrations of interest** · WHOOP API and Apple HealthKit
 
 ## Selected code
 
 **[Pain genetics](https://github.com/1ysander/gwas-snp-analysis)** · Python  
 I mapped 107 pain-associated variants against regulatory regions from 222 cell-type datasets. The [script](https://github.com/1ysander/gwas-snp-analysis/blob/main/main.py) ranks cell types by direct overlap, then repeats the search with a 500-base-pair buffer on the chromosome with the highest variant density.
+
+</details>
