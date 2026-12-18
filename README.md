@@ -1,25 +1,28 @@
 # Lysander Elgar
 
-I study computer science and mathematics at Washington University in St. Louis. I’m interested in CompBio, especially immunology, as well as AI and ML.
+I study computer science and mathematics at Washington University in St. Louis. I build tools to classify cells, map nerve tissue and study how the immune system responds to transplants.
 
-## Spatial transcriptomics · Borcherding Lab & Chamessian Lab
+## Selected projects
 
-**Which cells sit next to each other in the dorsal root ganglion, and how consistent are those patterns across mice?**
+### [bHIVE](https://github.com/BorchLab/bHIVE) · Single-cell classification
 
-I built an R and Seurat pipeline for **34,540 cells across 37 mouse dorsal root ganglia**. I compare cell labels from a reference atlas with clusters learned from the data. When the evidence is ambiguous, the pipeline can assign a broader cell type or leave the cell unlabeled.
+I’m benchmarking a classifier inspired by B-cell selection against random forests, support vector machines and XGBoost. The model learns a small set of representative cells and uses them to label new observations. [Train a classifier](https://github.com/BorchLab/bHIVE#functional-api)
 
-For mice with tissue from both sides, I check whether the same cell pairs tend to be neighbors on the left and right.
+### TCR Graph · Kidney transplant rejection
 
-## Computational immunology · Borcherding Lab
+I’m studying whether patterns in networks of similar T-cell receptors help predict kidney transplant rejection beyond HLA mismatch alone. The lab’s [immNephila package](https://github.com/BorchLab/immNephila#quick-start) builds these networks from receptor sequences. [Earlier transplant analysis](https://github.com/ncborcherding/immApex_manuscript/blob/main/R/main.R) · [Preprint](https://pmc.ncbi.nlm.nih.gov/articles/PMC13174407/)
 
-I'm working on two manuscript projects. The links below go to the lab's public software and examples.
+### CosMx · Spatial transcriptomics
 
-| Project | Research question | Code |
-| :--- | :--- | :--- |
-| [immNephila](https://github.com/BorchLab/immNephila) | Can networks of similar T-cell receptors help predict kidney transplant rejection beyond what HLA mismatch tells us? | [Build a network](https://github.com/BorchLab/immNephila#quick-start) |
-| [bHIVE](https://github.com/BorchLab/bHIVE) | How well does a classifier inspired by B-cell selection perform against other machine learning methods? | [Train a classifier](https://github.com/BorchLab/bHIVE#functional-api) |
+I built an R and Seurat pipeline to map **34,540 cells across 37 mouse dorsal root ganglia** with the Borcherding and Chamessian labs. It compares labels from a reference atlas with clusters learned from gene expression data. When the evidence is ambiguous, it assigns a broader cell type or leaves the cell unlabeled.
 
-The lab's [earlier transplant analysis](https://github.com/ncborcherding/immApex_manuscript/blob/main/R/main.R) turns receptor sequences into networks, measures their structure, and compares predictive models. [Read the preprint](https://pmc.ncbi.nlm.nih.gov/articles/PMC13174407/).
+For mice with samples from both sides, I check whether the same cell types tend to be neighbors on the left and right.
+
+## Tools
+
+- **Programming and infrastructure** · R, Java, Python, Git, Google Cloud, Cloudflare hosting
+- **Modeling and analysis** · Seurat, igraph, randomForest, kernlab, XGBoost
+- **Wearable integrations of interest** · WHOOP API and Apple HealthKit
 
 ## Selected code
 
